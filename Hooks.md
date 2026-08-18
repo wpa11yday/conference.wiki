@@ -81,7 +81,7 @@
 
 - [`cmb2_meta_box_url`](cmb2_meta_box_url) Filter the CMB location url.
 
-## GitLabApi.php
+## GitHubApi.php
 
 - [`puc_api_error`](puc_api_error)
 
@@ -114,6 +114,7 @@
 
 - [`_options`](_options)
 - [`_query_args`](_query_args)
+- [`plugin_locale`](plugin_locale)
 - [`pre_inject_info`](pre_inject_info)
 - [`pre_inject_update`](pre_inject_update)
 - [`request_metadata_http_result`](request_metadata_http_result)
@@ -139,10 +140,6 @@
 
 - [`cmb2_get_metabox_form`](cmb2_get_metabox_form)
 - [`cmb2_get_metabox_form_format`](cmb2_get_metabox_form_format)
-
-## init.php
-
-- [`plugin_locale`](plugin_locale)
 
 ## session-template.php
 

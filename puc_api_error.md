@@ -23,16 +23,6 @@ add_action(
 
 ## Files
 
-- [src/plugin-update-checker/Puc/v5p2/Vcs/GitLabApi.php:270](https://github.com/wpa11yday/conference/blob/main/src/plugin-update-checker/Puc/v5p2/Vcs/GitLabApi.php#L270)
-```php
-do_action('puc_api_error', $response, null, $url, $this->slug)
-```
-
-- [src/plugin-update-checker/Puc/v5p2/Vcs/GitLabApi.php:284](https://github.com/wpa11yday/conference/blob/main/src/plugin-update-checker/Puc/v5p2/Vcs/GitLabApi.php#L284)
-```php
-do_action('puc_api_error', $error, $response, $url, $this->slug)
-```
-
 - [src/plugin-update-checker/Puc/v5p2/Vcs/GitHubApi.php:261](https://github.com/wpa11yday/conference/blob/main/src/plugin-update-checker/Puc/v5p2/Vcs/GitHubApi.php#L261)
 ```php
 do_action('puc_api_error', $response, null, $url, $this->slug)
@@ -43,7 +33,7 @@ do_action('puc_api_error', $response, null, $url, $this->slug)
 do_action('puc_api_error', $error, $response, $url, $this->slug)
 ```
 
-- [src/plugin-update-checker/Puc/v5p2/Vcs/PluginUpdateChecker.php:66](https://github.com/wpa11yday/conference/blob/main/src/plugin-update-checker/Puc/v5p2/Vcs/PluginUpdateChecker.php#L66)
+- [src/plugin-update-checker/Puc/v5p2/Vcs/ThemeUpdateChecker.php:45](https://github.com/wpa11yday/conference/blob/main/src/plugin-update-checker/Puc/v5p2/Vcs/ThemeUpdateChecker.php#L45)
 ```php
 do_action(
 					'puc_api_error',
@@ -67,7 +57,7 @@ do_action('puc_api_error', $response, null, $url, $this->slug)
 do_action('puc_api_error', $error, $response, $url, $this->slug)
 ```
 
-- [src/plugin-update-checker/Puc/v5p2/Vcs/ThemeUpdateChecker.php:45](https://github.com/wpa11yday/conference/blob/main/src/plugin-update-checker/Puc/v5p2/Vcs/ThemeUpdateChecker.php#L45)
+- [src/plugin-update-checker/Puc/v5p2/Vcs/PluginUpdateChecker.php:66](https://github.com/wpa11yday/conference/blob/main/src/plugin-update-checker/Puc/v5p2/Vcs/PluginUpdateChecker.php#L66)
 ```php
 do_action(
 					'puc_api_error',
@@ -79,6 +69,16 @@ do_action(
 					),
 					null, null, $this->slug
 				)
+```
+
+- [src/plugin-update-checker/Puc/v5p2/Vcs/GitLabApi.php:270](https://github.com/wpa11yday/conference/blob/main/src/plugin-update-checker/Puc/v5p2/Vcs/GitLabApi.php#L270)
+```php
+do_action('puc_api_error', $response, null, $url, $this->slug)
+```
+
+- [src/plugin-update-checker/Puc/v5p2/Vcs/GitLabApi.php:284](https://github.com/wpa11yday/conference/blob/main/src/plugin-update-checker/Puc/v5p2/Vcs/GitLabApi.php#L284)
+```php
+do_action('puc_api_error', $error, $response, $url, $this->slug)
 ```
 
 - [src/plugin-update-checker/Puc/v5p2/Metadata.php:46](https://github.com/wpa11yday/conference/blob/main/src/plugin-update-checker/Puc/v5p2/Metadata.php#L46)

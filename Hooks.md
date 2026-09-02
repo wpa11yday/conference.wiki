@@ -141,11 +141,6 @@
 - [`cmb2_get_metabox_form`](cmb2_get_metabox_form)
 - [`cmb2_get_metabox_form_format`](cmb2_get_metabox_form_format)
 
-## session-template.php
-
-- [`wpcs_filter_single_session_speakers`](wpcs_filter_single_session_speakers)
-- [`wpsc_single_taxonomies`](wpsc_single_taxonomies)
-
 ## wp-conference-schedule.php
 
 - [`excerpt_more`](excerpt_more)

@@ -16,7 +16,7 @@ add_filter(
 
 ## Files
 
-- [src/wp-conference-schedule.php:696](https://github.com/wpa11yday/conference/blob/main/src/wp-conference-schedule.php#L696)
+- [src/wp-conference-schedule.php:701](https://github.com/wpa11yday/conference/blob/main/src/wp-conference-schedule.php#L701)
 ```php
 apply_filters( 'excerpt_more', ' ' . '&hellip;' )
 ```

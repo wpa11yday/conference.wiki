@@ -83,12 +83,7 @@
 
 ## Metadata.php
 
-- [`puc_api_error`](puc_api_error)
 - [`retain_fields`](retain_fields)
-
-## PluginUpdateChecker.php
-
-- [`request_info_result`](request_info_result)
 
 ## PucFactory.php
 
@@ -114,6 +109,8 @@
 - [`plugin_locale`](plugin_locale)
 - [`pre_inject_info`](pre_inject_info)
 - [`pre_inject_update`](pre_inject_update)
+- [`puc_api_error`](puc_api_error)
+- [`request_info_result`](request_info_result)
 - [`request_metadata_http_result`](request_metadata_http_result)
 - [`request_update_result`](request_update_result)
 

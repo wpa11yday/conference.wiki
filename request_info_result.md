@@ -4,11 +4,11 @@
 add_filter(
    'request_info_result',
     function(
-        $pluginInfo,
-        $result
+        $info,
+        $ret
     ) {
         // Your code here.
-        return $pluginInfo;
+        return $info;
     },
     10,
     2
@@ -17,19 +17,19 @@ add_filter(
 
 ## Parameters
 
-- `$pluginInfo` Other variable names: `$info`
-- `$result` Other variable names: `$ret`
+- `$info` Other variable names: `$pluginInfo`
+- `$ret` Other variable names: `$result`
 
 ## Files
-
-- [src/plugin-update-checker/Puc/v5p2/Plugin/UpdateChecker.php:149](https://github.com/wpa11yday/conference/blob/main/src/plugin-update-checker/Puc/v5p2/Plugin/UpdateChecker.php#L149)
-```php
-apply_filters($this->getUniqueName('request_info_result'), $pluginInfo, $result)
-```
 
 - [src/plugin-update-checker/Puc/v5p2/Vcs/PluginUpdateChecker.php:110](https://github.com/wpa11yday/conference/blob/main/src/plugin-update-checker/Puc/v5p2/Vcs/PluginUpdateChecker.php#L110)
 ```php
 apply_filters($this->getUniqueName('request_info_result'), $info, null)
+```
+
+- [src/plugin-update-checker/Puc/v5p2/Plugin/UpdateChecker.php:149](https://github.com/wpa11yday/conference/blob/main/src/plugin-update-checker/Puc/v5p2/Plugin/UpdateChecker.php#L149)
+```php
+apply_filters($this->getUniqueName('request_info_result'), $pluginInfo, $result)
 ```
 
 

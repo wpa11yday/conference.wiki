@@ -81,9 +81,17 @@
 
 - [`cmb2_meta_box_url`](cmb2_meta_box_url) Filter the CMB location url.
 
+## GitHubApi.php
+
+- [`puc_api_error`](puc_api_error)
+
 ## Metadata.php
 
 - [`retain_fields`](retain_fields)
+
+## PluginUpdateChecker.php
+
+- [`request_info_result`](request_info_result)
 
 ## PucFactory.php
 
@@ -106,11 +114,8 @@
 
 - [`_options`](_options)
 - [`_query_args`](_query_args)
-- [`plugin_locale`](plugin_locale)
 - [`pre_inject_info`](pre_inject_info)
 - [`pre_inject_update`](pre_inject_update)
-- [`puc_api_error`](puc_api_error)
-- [`request_info_result`](request_info_result)
 - [`request_metadata_http_result`](request_metadata_http_result)
 - [`request_update_result`](request_update_result)
 
@@ -134,6 +139,10 @@
 
 - [`cmb2_get_metabox_form`](cmb2_get_metabox_form)
 - [`cmb2_get_metabox_form_format`](cmb2_get_metabox_form_format)
+
+## init.php
+
+- [`plugin_locale`](plugin_locale)
 
 ## wp-conference-schedule.php
 

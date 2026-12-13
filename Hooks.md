@@ -81,10 +81,6 @@
 
 - [`cmb2_meta_box_url`](cmb2_meta_box_url) Filter the CMB location url.
 
-## GitHubApi.php
-
-- [`puc_api_error`](puc_api_error)
-
 ## Metadata.php
 
 - [`retain_fields`](retain_fields)
@@ -102,6 +98,10 @@
 
 - [`check_now`](check_now)
 - [`first_check_time`](first_check_time)
+
+## ThemeUpdateChecker.php
+
+- [`puc_api_error`](puc_api_error)
 
 ## Ui.php
 

@@ -4,9 +4,9 @@
 add_action(
    'puc_api_error',
     function(
-        $response,
+        $new_wp_error,
         $ret = null,
-        string $url = null,
+        string $ret = null,
         $slug = null
     ) {
         // Your code here.
@@ -16,24 +16,14 @@ add_action(
 
 ## Parameters
 
-- `$response` Other variable names: `$error`, `$new_wp_error`, `$valid`, `$status`
+- `$new_wp_error` Other variable names: `$response`, `$error`, `$valid`, `$status`
 - `$ret` Other variable names: `$response`, `$result`
-- *`string`* `$url` Other variable names: `$ret`
+- *`string`* `$ret` Other variable names: `$url`
 - `$slug`
 
 ## Files
 
-- [src/plugin-update-checker/Puc/v5p2/Vcs/GitHubApi.php:261](https://github.com/wpa11yday/conference/blob/main/src/plugin-update-checker/Puc/v5p2/Vcs/GitHubApi.php#L261)
-```php
-do_action('puc_api_error', $response, null, $url, $this->slug)
-```
-
-- [src/plugin-update-checker/Puc/v5p2/Vcs/GitHubApi.php:276](https://github.com/wpa11yday/conference/blob/main/src/plugin-update-checker/Puc/v5p2/Vcs/GitHubApi.php#L276)
-```php
-do_action('puc_api_error', $error, $response, $url, $this->slug)
-```
-
-- [src/plugin-update-checker/Puc/v5p2/Vcs/PluginUpdateChecker.php:66](https://github.com/wpa11yday/conference/blob/main/src/plugin-update-checker/Puc/v5p2/Vcs/PluginUpdateChecker.php#L66)
+- [src/plugin-update-checker/Puc/v5p2/Vcs/ThemeUpdateChecker.php:45](https://github.com/wpa11yday/conference/blob/main/src/plugin-update-checker/Puc/v5p2/Vcs/ThemeUpdateChecker.php#L45)
 ```php
 do_action(
 					'puc_api_error',
@@ -47,7 +37,27 @@ do_action(
 				)
 ```
 
-- [src/plugin-update-checker/Puc/v5p2/Vcs/ThemeUpdateChecker.php:45](https://github.com/wpa11yday/conference/blob/main/src/plugin-update-checker/Puc/v5p2/Vcs/ThemeUpdateChecker.php#L45)
+- [src/plugin-update-checker/Puc/v5p2/Vcs/GitHubApi.php:261](https://github.com/wpa11yday/conference/blob/main/src/plugin-update-checker/Puc/v5p2/Vcs/GitHubApi.php#L261)
+```php
+do_action('puc_api_error', $response, null, $url, $this->slug)
+```
+
+- [src/plugin-update-checker/Puc/v5p2/Vcs/GitHubApi.php:276](https://github.com/wpa11yday/conference/blob/main/src/plugin-update-checker/Puc/v5p2/Vcs/GitHubApi.php#L276)
+```php
+do_action('puc_api_error', $error, $response, $url, $this->slug)
+```
+
+- [src/plugin-update-checker/Puc/v5p2/Vcs/BitBucketApi.php:219](https://github.com/wpa11yday/conference/blob/main/src/plugin-update-checker/Puc/v5p2/Vcs/BitBucketApi.php#L219)
+```php
+do_action('puc_api_error', $response, null, $url, $this->slug)
+```
+
+- [src/plugin-update-checker/Puc/v5p2/Vcs/BitBucketApi.php:240](https://github.com/wpa11yday/conference/blob/main/src/plugin-update-checker/Puc/v5p2/Vcs/BitBucketApi.php#L240)
+```php
+do_action('puc_api_error', $error, $response, $url, $this->slug)
+```
+
+- [src/plugin-update-checker/Puc/v5p2/Vcs/PluginUpdateChecker.php:66](https://github.com/wpa11yday/conference/blob/main/src/plugin-update-checker/Puc/v5p2/Vcs/PluginUpdateChecker.php#L66)
 ```php
 do_action(
 					'puc_api_error',
@@ -67,16 +77,6 @@ do_action('puc_api_error', $response, null, $url, $this->slug)
 ```
 
 - [src/plugin-update-checker/Puc/v5p2/Vcs/GitLabApi.php:284](https://github.com/wpa11yday/conference/blob/main/src/plugin-update-checker/Puc/v5p2/Vcs/GitLabApi.php#L284)
-```php
-do_action('puc_api_error', $error, $response, $url, $this->slug)
-```
-
-- [src/plugin-update-checker/Puc/v5p2/Vcs/BitBucketApi.php:219](https://github.com/wpa11yday/conference/blob/main/src/plugin-update-checker/Puc/v5p2/Vcs/BitBucketApi.php#L219)
-```php
-do_action('puc_api_error', $response, null, $url, $this->slug)
-```
-
-- [src/plugin-update-checker/Puc/v5p2/Vcs/BitBucketApi.php:240](https://github.com/wpa11yday/conference/blob/main/src/plugin-update-checker/Puc/v5p2/Vcs/BitBucketApi.php#L240)
 ```php
 do_action('puc_api_error', $error, $response, $url, $this->slug)
 ```

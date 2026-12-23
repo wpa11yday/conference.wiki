@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [src/wp-conference-schedule.php:253](https://github.com/wpa11yday/conference/blob/main/src/wp-conference-schedule.php#L253)
+- [src/wp-conference-schedule.php:239](https://github.com/wpa11yday/conference/blob/main/src/wp-conference-schedule.php#L239)
 ```php
 apply_filters( 'wpcs_filter_session_speaker_meta_field', $cmb )
 ```

@@ -3,22 +3,22 @@
 ```php
 add_filter(
    'excerpt_more',
-    function( string $_____hellip_ ) {
+    function( string $__hellip_ ) {
         // Your code here.
-        return $_____hellip_;
+        return $__hellip_;
     }
 );
 ```
 
 ## Parameters
 
-- *`string`* `$_____hellip_`
+- *`string`* `$__hellip_`
 
 ## Files
 
-- [src/wp-conference-schedule.php:705](https://github.com/wpa11yday/conference/blob/main/src/wp-conference-schedule.php#L705)
+- [src/wp-conference-schedule.php:697](https://github.com/wpa11yday/conference/blob/main/src/wp-conference-schedule.php#L697)
 ```php
-apply_filters( 'excerpt_more', ' ' . '&hellip;' )
+apply_filters( 'excerpt_more', ' &hellip;' )
 ```
 
 

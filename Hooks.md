@@ -3,10 +3,6 @@
 
 - [`retain_fields`](retain_fields)
 
-## PluginUpdateChecker.php
-
-- [`request_info_result`](request_info_result)
-
 ## PucFactory.php
 
 - [`puc_get_source_uri`](puc_get_source_uri)
@@ -16,6 +12,10 @@
 
 - [`check_now`](check_now)
 - [`first_check_time`](first_check_time)
+
+## ThemeUpdateChecker.php
+
+- [`puc_api_error`](puc_api_error)
 
 ## Ui.php
 
@@ -31,7 +31,7 @@
 - [`plugin_locale`](plugin_locale)
 - [`pre_inject_info`](pre_inject_info)
 - [`pre_inject_update`](pre_inject_update)
-- [`puc_api_error`](puc_api_error)
+- [`request_info_result`](request_info_result)
 - [`request_metadata_http_result`](request_metadata_http_result)
 - [`request_update_result`](request_update_result)
 

@@ -4,9 +4,9 @@
 add_action(
    'puc_api_error',
     function(
-        $status,
-        $result = null,
-        string $url = null,
+        $new_wp_error,
+        $ret = null,
+        string $ret = null,
         $slug = null
     ) {
         // Your code here.
@@ -16,47 +16,12 @@ add_action(
 
 ## Parameters
 
-- `$status` Other variable names: `$new_wp_error`, `$valid`, `$response`, `$error`
-- `$result` Other variable names: `$ret`, `$response`
-- *`string`* `$url` Other variable names: `$ret`
+- `$new_wp_error` Other variable names: `$response`, `$error`, `$valid`, `$status`
+- `$ret` Other variable names: `$response`, `$result`
+- *`string`* `$ret` Other variable names: `$url`
 - `$slug`
 
 ## Files
-
-- [src/plugin-update-checker/Puc/v5p2/UpdateChecker.php:689](https://github.com/wpa11yday/conference/blob/main/src/plugin-update-checker/Puc/v5p2/UpdateChecker.php#L689)
-```php
-do_action('puc_api_error', $status, $result, $url, $this->slug)
-```
-
-- [src/plugin-update-checker/Puc/v5p2/Metadata.php:46](https://github.com/wpa11yday/conference/blob/main/src/plugin-update-checker/Puc/v5p2/Metadata.php#L46)
-```php
-do_action('puc_api_error', new WP_Error('puc-invalid-json', $errorMessage))
-```
-
-- [src/plugin-update-checker/Puc/v5p2/Metadata.php:54](https://github.com/wpa11yday/conference/blob/main/src/plugin-update-checker/Puc/v5p2/Metadata.php#L54)
-```php
-do_action('puc_api_error', $valid)
-```
-
-- [src/plugin-update-checker/Puc/v5p2/Vcs/BitBucketApi.php:219](https://github.com/wpa11yday/conference/blob/main/src/plugin-update-checker/Puc/v5p2/Vcs/BitBucketApi.php#L219)
-```php
-do_action('puc_api_error', $response, null, $url, $this->slug)
-```
-
-- [src/plugin-update-checker/Puc/v5p2/Vcs/BitBucketApi.php:240](https://github.com/wpa11yday/conference/blob/main/src/plugin-update-checker/Puc/v5p2/Vcs/BitBucketApi.php#L240)
-```php
-do_action('puc_api_error', $error, $response, $url, $this->slug)
-```
-
-- [src/plugin-update-checker/Puc/v5p2/Vcs/GitLabApi.php:270](https://github.com/wpa11yday/conference/blob/main/src/plugin-update-checker/Puc/v5p2/Vcs/GitLabApi.php#L270)
-```php
-do_action('puc_api_error', $response, null, $url, $this->slug)
-```
-
-- [src/plugin-update-checker/Puc/v5p2/Vcs/GitLabApi.php:284](https://github.com/wpa11yday/conference/blob/main/src/plugin-update-checker/Puc/v5p2/Vcs/GitLabApi.php#L284)
-```php
-do_action('puc_api_error', $error, $response, $url, $this->slug)
-```
 
 - [src/plugin-update-checker/Puc/v5p2/Vcs/ThemeUpdateChecker.php:45](https://github.com/wpa11yday/conference/blob/main/src/plugin-update-checker/Puc/v5p2/Vcs/ThemeUpdateChecker.php#L45)
 ```php
@@ -72,16 +37,6 @@ do_action(
 				)
 ```
 
-- [src/plugin-update-checker/Puc/v5p2/Vcs/GitHubApi.php:261](https://github.com/wpa11yday/conference/blob/main/src/plugin-update-checker/Puc/v5p2/Vcs/GitHubApi.php#L261)
-```php
-do_action('puc_api_error', $response, null, $url, $this->slug)
-```
-
-- [src/plugin-update-checker/Puc/v5p2/Vcs/GitHubApi.php:276](https://github.com/wpa11yday/conference/blob/main/src/plugin-update-checker/Puc/v5p2/Vcs/GitHubApi.php#L276)
-```php
-do_action('puc_api_error', $error, $response, $url, $this->slug)
-```
-
 - [src/plugin-update-checker/Puc/v5p2/Vcs/PluginUpdateChecker.php:66](https://github.com/wpa11yday/conference/blob/main/src/plugin-update-checker/Puc/v5p2/Vcs/PluginUpdateChecker.php#L66)
 ```php
 do_action(
@@ -94,6 +49,51 @@ do_action(
 					),
 					null, null, $this->slug
 				)
+```
+
+- [src/plugin-update-checker/Puc/v5p2/Vcs/BitBucketApi.php:219](https://github.com/wpa11yday/conference/blob/main/src/plugin-update-checker/Puc/v5p2/Vcs/BitBucketApi.php#L219)
+```php
+do_action('puc_api_error', $response, null, $url, $this->slug)
+```
+
+- [src/plugin-update-checker/Puc/v5p2/Vcs/BitBucketApi.php:240](https://github.com/wpa11yday/conference/blob/main/src/plugin-update-checker/Puc/v5p2/Vcs/BitBucketApi.php#L240)
+```php
+do_action('puc_api_error', $error, $response, $url, $this->slug)
+```
+
+- [src/plugin-update-checker/Puc/v5p2/Vcs/GitHubApi.php:261](https://github.com/wpa11yday/conference/blob/main/src/plugin-update-checker/Puc/v5p2/Vcs/GitHubApi.php#L261)
+```php
+do_action('puc_api_error', $response, null, $url, $this->slug)
+```
+
+- [src/plugin-update-checker/Puc/v5p2/Vcs/GitHubApi.php:276](https://github.com/wpa11yday/conference/blob/main/src/plugin-update-checker/Puc/v5p2/Vcs/GitHubApi.php#L276)
+```php
+do_action('puc_api_error', $error, $response, $url, $this->slug)
+```
+
+- [src/plugin-update-checker/Puc/v5p2/Vcs/GitLabApi.php:270](https://github.com/wpa11yday/conference/blob/main/src/plugin-update-checker/Puc/v5p2/Vcs/GitLabApi.php#L270)
+```php
+do_action('puc_api_error', $response, null, $url, $this->slug)
+```
+
+- [src/plugin-update-checker/Puc/v5p2/Vcs/GitLabApi.php:284](https://github.com/wpa11yday/conference/blob/main/src/plugin-update-checker/Puc/v5p2/Vcs/GitLabApi.php#L284)
+```php
+do_action('puc_api_error', $error, $response, $url, $this->slug)
+```
+
+- [src/plugin-update-checker/Puc/v5p2/Metadata.php:46](https://github.com/wpa11yday/conference/blob/main/src/plugin-update-checker/Puc/v5p2/Metadata.php#L46)
+```php
+do_action('puc_api_error', new WP_Error('puc-invalid-json', $errorMessage))
+```
+
+- [src/plugin-update-checker/Puc/v5p2/Metadata.php:54](https://github.com/wpa11yday/conference/blob/main/src/plugin-update-checker/Puc/v5p2/Metadata.php#L54)
+```php
+do_action('puc_api_error', $valid)
+```
+
+- [src/plugin-update-checker/Puc/v5p2/UpdateChecker.php:689](https://github.com/wpa11yday/conference/blob/main/src/plugin-update-checker/Puc/v5p2/UpdateChecker.php#L689)
+```php
+do_action('puc_api_error', $status, $result, $url, $this->slug)
 ```
 
 
